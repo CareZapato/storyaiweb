@@ -1,57 +1,131 @@
-# StoryAI Frontend
+# 📚 StoryAI Web
 
-Aplicación web React para gestión de historias narrativas. Interfaz frontend que se conecta a una API REST backend en Spring Boot.
+**Interactive Narrative Writing Tool** - A React frontend application for managing narrative stories with comprehensive writing tools.
 
-## 🚀 Características principales
+[![React](https://img.shields.io/badge/React-18+-blue.svg)](https://reactjs.org/)
+[![Material-UI](https://img.shields.io/badge/Material--UI-5+-blue.svg)](https://mui.com/)
+[![Vite](https://img.shields.io/badge/Vite-4+-yellow.svg)](https://vitejs.dev/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
-- **Gestión de usuarios**: Login y manejo de sesiones
-- **Dashboard de historias**: Crear, editar y gestionar historias
-- **Editor narrativo**: Gestión completa de elementos narrativos:
-  - Capítulos y escenas
-  - Personajes y localizaciones
-  - Arcos argumentales
-  - Eventos y líneas temporales
-  - Anotaciones
-- **Interfaz intuitiva**: Material UI con diseño responsive
-- **Validaciones robustas**: Formik + Yup para formularios
-- **Gestión de estado**: React Context API
+## 🚀 Features
 
-## 🛠️ Stack tecnológico
+- **👤 User Authentication**: Email/password login with persistent sessions
+- **📖 Story Dashboard**: Create, edit, and manage multiple stories
+- **✍️ Narrative Editor**: Complete story management tools:
+  - 📑 Chapters and scenes
+  - 🎭 Characters and locations
+  - 📈 Story arcs
+  - ⏰ Events and timelines
+  - 📝 Annotations and notes
+- **🎨 Modern UI**: Material UI with responsive design
+- **✅ Form Validation**: Robust validation with Formik + Yup
+- **🔄 State Management**: React Context API for global state
 
-- **React 18+** con hooks
-- **Material UI** para componentes
-- **React Router** para navegación
-- **Axios** para llamadas API
-- **Formik + Yup** para formularios y validaciones
-- **React Context** para estado global
+## 🛠️ Tech Stack
 
-## 📋 Prerequisitos
+- **React 18+** with hooks
+- **Material UI** for components
+- **React Router** for navigation
+- **Axios** for API calls
+- **Formik + Yup** for forms and validation
+- **Vite** for build tooling
+- **React Context** for state management
+
+## 📋 Prerequisites
 
 - Node.js 16+ 
 - npm o yarn
 - Backend API corriendo en `http://localhost:8080`
 
-## 🔧 Instalación
+## 🔧 Installation
 
-1. **Clonar el repositorio**
+1. **Clone the repository**
    ```bash
-   git clone <repositorio>
-   cd StoryAI/FrontEnd
+   git clone https://github.com/CareZapato/StoryAIweb.git
+   cd StoryAIweb
    ```
 
-2. **Instalar dependencias**
+2. **Install dependencies**
    ```bash
    npm install
    ```
 
-3. **Configurar variables de entorno**
-   - Copiar `.env.example` a `.env`
-   - Ajustar la URL del API backend si es necesario:
+3. **Environment setup**
+   - Create a `.env` file in the root directory
+   - Configure the backend API URL (optional):
      ```
      REACT_APP_API_URL=http://localhost:8080/api
      ```
 
-4. **Iniciar la aplicación**
+4. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+
+5. **Open your browser**
+   - Navigate to `http://localhost:5173`
+   - Use any email/password to login (development mode)
+
+## 📁 Project Structure
+
+```
+src/
+├── components/          # Reusable components
+│   ├── auth/           # Authentication components
+│   └── historia/       # Story management components
+├── contexts/           # React context providers
+├── hooks/              # Custom React hooks
+├── pages/              # Main page components
+├── services/           # API service layer
+└── utils/              # Utility functions
+```
+
+## 🔑 Authentication
+
+Currently in **development mode** - accepts any email/password combination for login. This allows for easy testing and development without backend dependencies.
+
+## 🌐 API Integration
+
+The application includes a complete service layer with 13 API services ready for backend integration:
+
+- User management
+- Story CRUD operations
+- Character management
+- Location management
+- Chapter and scene management
+- Story arcs and events
+- Timeline management
+- Annotations
+
+## 🚀 Build for Production
+
+```bash
+npm run build
+```
+
+## 🤝 Contributing
+
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📝 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 👨‍💻 Author
+
+**CareZapato** - [GitHub Profile](https://github.com/CareZapato)
+
+## 📞 Support
+
+If you encounter any issues or have questions, please [open an issue](https://github.com/CareZapato/StoryAIweb/issues) on GitHub.
+
+---
+
+⭐ **Star this repo** if you find it helpful!
    ```bash
    npm start
    ```
