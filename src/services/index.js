@@ -1,0 +1,14 @@
+// Índice de servicios para facilitar las importaciones
+export { default as apiClient } from './apiClient';
+export { default as authService } from './authService';
+export { default as historiaService } from './historiaService';
+export { default as escenaService } from './escenaService';
+export { default as capituloService } from './capituloService';
+export { default as personajeService } from './personajeService';
+export { default as localizacionService } from './localizacionService';
+export { default as arcoService } from './arcoService';
+export { default as eventoService } from './eventoService';
+export { default as lineaTemporalService } from './lineaTemporalService';
+export { default as anotacionService } from './anotacionService';
+export { default as usuarioService } from './usuarioService';
+export { default as rootService } from './rootService';
